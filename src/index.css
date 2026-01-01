@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Mengatur font agar lebih modern dan bersih */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Penting: Hapus display: flex dari body bawaan Vite 
+   agar layout aplikasi kamu bisa memanjang ke bawah dengan benar */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #0f172a; /* Warna slate-900 sebagai dasar */
+}
